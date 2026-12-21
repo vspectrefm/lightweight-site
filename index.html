@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>I Lost My Soul to a Lightweight</title>
+  <meta name="description" content="One shot. One soul. No refund button. A late-night companion menu for the OoC story I Lost My Soul to a Lightweight.">
+  <meta name="theme-color" content="#120c0a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+  <!-- Config + art manifest load first so main.js can read them. -->
+  <script src="js/config.js" defer></script>
+  <script src="js/art-manifest.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the bar</a>
+
+  <header class="topbar">
+    <a class="topbar__brand" href="#bar" aria-label="The Pending Tab, back to top">
+      <img src="public/ornaments/bat-sigil.svg" alt="" width="28" height="28">
+      <span>The Pending Tab</span>
+    </a>
+    <nav class="topbar__nav" aria-label="Menu sections">
+      <a href="#menu">House drinks</a>
+      <a href="#crowd">Tonight’s crowd</a>
+      <a href="#last-call">Last call</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 1. THE BAR ------------------------------------------------ -->
+    <section id="bar" class="bar" aria-labelledby="title">
+      <div class="bar__mirror">
+        <span class="corner corner--tl" aria-hidden="true"></span>
+        <span class="corner corner--tr" aria-hidden="true"></span>
+        <span class="corner corner--bl" aria-hidden="true"></span>
+        <span class="corner corner--br" aria-hidden="true"></span>
+        <figure class="art art--hero" data-art="hero">
+          <img src="public/art/hero/PENDING_TAB_HERO.webp"
+               alt="Abby, the fruit-bat demon bartender of the Pending Tab, making her first appearance at the bar."
+               width="1920" height="1080" fetchpriority="high" decoding="async">
+          <div class="ph" aria-hidden="true">
+            <span class="ph__label">Abby · first appearance</span>
+            <code class="ph__path">public/art/hero/PENDING_TAB_HERO.webpp</code>
+          </div>
+        </figure>
+      </div>
+
+      <div class="bar__sign">
+        <p class="bar__kicker">Now pouring at the Pending Tab</p>
+        <h1 id="title" class="title">
+          <span class="title__line">I Lost My Soul</span>
+          <span class="title__small">to a</span>
+          <span class="title__line title__line--green">Lightweight</span>
+        </h1>
+        <p class="tagline">One shot. One soul. <em>No refund button.</em></p>
+        <p class="pitch">
+          Abby challenges you to a blind drinking game for your soul. She takes one shot and folds behind the bar.
+          The till has your soul, the wager never finished, and the regulars are still expecting service.
+        </p>
+        <div class="play-slot" data-play></div>
+      </div>
+
+      <!-- The receipt -->
+      <div class="receipt-wrap">
+        <article class="receipt" aria-label="Bar receipt">
+          <header class="receipt__head">
+            <p class="receipt__house">THE PENDING TAB</p>
+            <p class="receipt__sub">open late · closes never</p>
+          </header>
+          <dl class="receipt__meta">
+            <div><dt>Ticket</dt><dd>#0001</dd></div>
+            <div><dt>Seat</dt><dd>Bar, stool 1</dd></div>
+            <div><dt>Opened</dt><dd><time data-clock>--:--</time></dd></div>
+            <div><dt>Server</dt><dd>ABBY</dd></div>
+          </dl>
+          <ul class="receipt__items">
+            <li><span>Blind drinking game</span><span>×1</span></li>
+            <li><span>Shots taken (bartender)</span><span>1</span></li>
+            <li><span>Wager: one soul (yours)</span><span>HELD</span></li>
+            <li class="receipt__muted"><span>Refund button</span><span>N/A</span></li>
+          </ul>
+          <p class="receipt__total"><span>Balance</span><span>???</span></p>
+          <div class="stamp" role="img" aria-label="Stamped: One soul held. Result pending.">
+            <span class="stamp__a">ONE SOUL HELD</span>
+            <span class="stamp__b">RESULT PENDING</span>
+          </div>
+          <p class="receipt__foot">Keep this receipt. Someone has to read it eventually.</p>
+          <div class="barcode" aria-hidden="true"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. HOUSE DRINKS ------------------------------------------- -->
+    <section id="menu" class="menu" aria-labelledby="menu-title">
+      <div class="shelf" aria-hidden="true"></div>
+      <div class="menu__card">
+        <span class="corner corner--tl" aria-hidden="true"></span>
+        <span class="corner corner--tr" aria-hidden="true"></span>
+        <span class="corner corner--bl" aria-hidden="true"></span>
+        <span class="corner corner--br" aria-hidden="true"></span>
+        <p class="menu__kicker">Mixed by Abby · when upright</p>
+        <h2 id="menu-title" class="section-title">House Drinks</h2>
+        <img class="rule" src="public/ornaments/brass-rule.svg" alt="" width="480" height="32">
+
+        <ol class="drinks">
+          <li class="drink" data-glow="#e2486b">
+            <img class="drink__glass" src="public/ornaments/glass-loose-lips.svg" alt="" width="96" height="96">
+            <div class="drink__body">
+              <h3 class="drink__name">Loose Lips <span class="drink__dots" aria-hidden="true"></span> <span class="drink__price">one secret</span></h3>
+              <p class="drink__desc">Gets you one honest answer. Exactly one. Choose the question carefully.</p>
+            </div>
+          </li>
+          <li class="drink" data-glow="#8fe04f">
+            <img class="drink__glass" src="public/ornaments/glass-cold-read.svg" alt="" width="96" height="96">
+            <div class="drink__body">
+              <h3 class="drink__name">Cold Read <span class="drink__dots" aria-hidden="true"></span> <span class="drink__price">a memory, borrowed</span></h3>
+              <p class="drink__desc">Lets you taste a memory attached to a glass. Whose memory depends on whose glass.</p>
+            </div>
+          </li>
+          <li class="drink" data-glow="#e3a04a">
+            <img class="drink__glass" src="public/ornaments/glass-on-the-house.svg" alt="" width="96" height="96">
+            <div class="drink__body">
+              <h3 class="drink__name">On the House <span class="drink__dots" aria-hidden="true"></span> <span class="drink__price">no charge*</span></h3>
+              <p class="drink__desc">Holds you to the next request you agree to. <span class="fine">*The charge is the request.</span></p>
+            </div>
+          </li>
+        </ol>
+
+        <p class="menu__note">
+          <strong>House rules:</strong> fictional drinks, not recipes. Nobody has to drink to get involved —
+          sitting at the bar and asking questions counts as participating.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. TONIGHT'S CROWD + 4. ABBY'S SHIMMY --------------------- -->
+    <section id="crowd" class="crowd" aria-labelledby="crowd-title">
+      <header class="crowd__head">
+        <p class="menu__kicker">Booths filling up</p>
+        <h2 id="crowd-title" class="section-title">Tonight’s Crowd</h2>
+        <img class="rule" src="public/ornaments/brass-rule.svg" alt="" width="480" height="32">
+      </header>
+
+      <div class="leads" data-group="lead"></div>
+
+      <h3 class="group-title"><span>The Regulars</span></h3>
+      <div class="frames" data-group="regular"></div>
+
+      <h3 class="group-title"><span>Late-Night Arrivals</span></h3>
+      <div class="frames" data-group="arrival"></div>
+
+      <noscript>
+        <p class="noscript">The cast list needs JavaScript to pull everyone in from the art manifest.</p>
+      </noscript>
+    </section>
+
+    <!-- 5. LAST CALL --------------------------------------------- -->
+    <section id="last-call" class="last" aria-labelledby="last-title">
+      <h2 id="last-title" class="visually-hidden">Last call</h2>
+      <p class="last__bell" aria-hidden="true">Last call</p>
+      <blockquote class="last__quote">
+        <p>“If anyone asks, that was a very large shot.”</p>
+        <footer>— Abby, Bartender of the Pending Tab</footer>
+      </blockquote>
+      <div class="play-slot" data-play></div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <img src="public/ornaments/bat-sigil.svg" alt="" width="36" height="36">
+    <p>A companion menu for <em>I Lost My Soul to a Lightweight</em>, an interactive story on OoC.</p>
+    <p class="site-foot__small">The Pending Tab is fictional. Please don’t wager your soul at a real bar.</p>
+  </footer>
+</body>
+</html>

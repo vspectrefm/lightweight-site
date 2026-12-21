@@ -1,0 +1,14 @@
+{
+  "name": "lost-my-soul-to-a-lightweight",
+  "private": true,
+  "description": "Static companion site for the OoC story I Lost My Soul to a Lightweight.",
+  "type": "module",
+  "scripts": {
+    "preview": "node tools/serve.mjs",
+    "preview:repo": "node tools/serve.mjs --base /lightweight/",
+    "check": "node tools/check-assets.mjs",
+    "check:release": "node tools/check-assets.mjs --release",
+    "build": "node tools/build.mjs",
+    "build:release": "node tools/build.mjs --release"
+  }
+}
